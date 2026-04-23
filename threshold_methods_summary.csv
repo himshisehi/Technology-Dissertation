@@ -1,0 +1,6 @@
+Method,Threshold Value,Employable Industries,Employable Percentage
+PERCENTILE,"102,035",10,25.6%
+MEAN_STD,"105,391",8,20.5%
+NATURAL_BREAKS,"202,755",5,12.8%
+GAUSSIAN_MIXTURE,"122,553",16,41.0%
+COMPOSITE,0,18,46.2%

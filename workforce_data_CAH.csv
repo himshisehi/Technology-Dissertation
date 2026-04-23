@@ -1,0 +1,40 @@
+Industry Code,Industry,Total_Workforce_Jobs, Total_Workforce_Jobs_Percent,Employee_Jobs, Employee_Jobs_Percent,Year,CAH_Code,CAH_Subject
+A,"Agriculture, forestry and fishing",35350,2.4,13800,1.1,2024,CAH06,"agriculture, food and related studies"
+B,Mining and quarrying,1480,0.1,1480,0.1,2024,CAH10,engineering and technology
+C,Manufacturing,140741,9.6,130691,10.2,2024,CAH10,engineering and technology
+C,Manufacturing,140741,9.6,130691,10.2,2024,CAH13,"architecture, building and planning"
+D,"Electricity, gas, steam and air conditioning supply",6915,0.5,6787,0.5,2024,CAH10,engineering and technology
+D,"Electricity, gas, steam and air conditioning supply",6915,0.5,6787,0.5,2024,CAH07,physical sciences
+E,"Water supply; sewerage, waste management and remediation activities",14218,1.0,14218,1.1,2024,CAH10,engineering and technology
+E,"Water supply; sewerage, waste management and remediation activities",14218,1.0,14218,1.1,2024,CAH07,physical sciences
+F,Construction,89749,6.1,63388,4.9,2024,CAH10,engineering and technology
+F,Construction,89749,6.1,63388,4.9,2024,CAH13,"architecture, building and planning"
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,181210,12.4,169118,13.2,2024,CAH15,social sciences
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,181210,12.4,169118,13.2,2024,CAH16,law
+H,Transportation and storage,53117,3.6,42426,3.3,2024,CAH10,engineering and technology
+H,Transportation and storage,53117,3.6,42426,3.3,2024,CAH15,social sciences
+I,Accommodation and food service activities,117239,8.0,103653,8.1,2024,CAH15,social sciences
+I,Accommodation and food service activities,117239,8.0,103653,8.1,2024,CAH16,law
+J,Information and communication,32206,2.2,27550,2.1,2024,CAH04,psychology
+J,Information and communication,32206,2.2,27550,2.1,2024,CAH11,computing
+K,Financial and insurance activities,37283,2.6,33964,2.6,2024,CAH15,social sciences
+K,Financial and insurance activities,37283,2.6,33964,2.6,2024,CAH11,computing
+L,Real estate activities,25191,1.7,22407,1.7,2024,CAH15,social sciences
+L,Real estate activities,25191,1.7,22407,1.7,2024,CAH16,law
+L,Real estate activities,25191,1.7,22407,1.7,2024,CAH17,business and management
+M,"Professional, scientific and technical activities",82294,5.6,64955,5.1,2024,CAH15,social sciences
+M,"Professional, scientific and technical activities",82294,5.6,64955,5.1,2024,CAH16,law
+M,"Professional, scientific and technical activities",82294,5.6,64955,5.1,2024,CAH02,subjects allied to medicine
+N,Administrative and support service activities,85599,5.9,78907,6.1,2024,CAH15,social sciences
+N,Administrative and support service activities,85599,5.9,78907,6.1,2024,CAH16,law
+N,Administrative and support service activities,85599,5.9,78907,6.1,2024,CAH02,subjects allied to medicine
+O,Public administration and defence; compulsory social security,108359,7.4,100417,7.8,2024,CAH15,social sciences
+O,Public administration and defence; compulsory social security,108359,7.4,100417,7.8,2024,CAH16,law
+O,Public administration and defence; compulsory social security,108359,7.4,100417,7.8,2024,CAH24,"media, journalism and communications"
+P,Education,131645,9.0,123797,9.6,2024,CAH22,education and teaching
+Q,Human health and social work activities,241828,16.6,225179,17.5,2024,CAH01,medicine and dentistry
+Q,Human health and social work activities,241828,16.6,225179,17.5,2024,CAH02,subjects allied to medicine
+Q,Human health and social work activities,241828,16.6,225179,17.5,2024,CAH13,"architecture, building and planning"
+R,"Arts, entertainment and recreation",41960,2.9,35444,2.8,2024,CAH20,"historical, philosophical and religious studies"
+R,"Arts, entertainment and recreation",41960,2.9,35444,2.8,2024,CAH24,"media, journalism and communications"
+S,Other service activities,30982,2.1,24240,1.9,2024,CAH23,combined and general studies

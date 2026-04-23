@@ -1,0 +1,48 @@
+row,Industry Code,Industry,Total Workforce Jobs, Total Workforce Jobs %,Employee Jobs, Employee Jobs %,Year,CAH Subject Code,CAH Subject 
+1,A,"Agriculture, forestry and fishing",35350,2.4,13800,1.1,2024,"	CAH07 ","Agriculture, food and related studies"
+2,B,Mining and quarrying,1480,0.1,1480,0.1,2024,CAH10-03-01,Minerals technology
+3,B,Mining and quarrying,1480,0.1,1480,0.1,2024,CAH10-01-07 ,Civil engineering
+4,B,Mining and quarrying,1480,0.1,1480,0.1,2024,CAH10-01-09 ,"Chemical, process and energy engineering"
+5,C,Manufacturing,140741,9.6,130691,10.2,2024,CAH06 ,Engineering & technology
+6,C,Manufacturing,140741,9.6,130691,10.2,2024,CAH05,"Architecture, building & planning"
+7,D,"Electricity, gas, steam and air conditioning supply",6915,0.5,6787,0.5,2024,CAH10-01-09,"Chemical, process and energy engineering"
+8,D,"Electricity, gas, steam and air conditioning supply",6915,0.5,6787,0.5,2024,CAH10-01-08,Electrical and electronic engineering
+9,D,"Electricity, gas, steam and air conditioning supply",6915,0.5,6787,0.5,2024,CAH07-02-01,Chemistry
+10,E,"Water supply; sewerage, waste management and remediation activities",14218,1,14218,1.1,2024,CAH10-01-07,Civil engineering
+11,E,"Water supply; sewerage, waste management and remediation activities",14218,1,14218,1.1,2024,CAH10-01-09,"Chemical, process and energy engineering"
+12,E,"Water supply; sewerage, waste management and remediation activities",14218,1,14218,1.1,2024,CAH07-04-02 ,Forensic and archaeological sciences
+13,E,"Water supply; sewerage, waste management and remediation activities",14218,1,14218,1.1,2024,CAH07-04-04,Natural sciences
+14,F,Construction,89749,6.1,63388,4.9,2024,CAH06 ,Engineering & technology
+15,F,Construction,89749,6.1,63388,4.9,2024,CAH05,"Architecture, building & planning"
+16,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,181210,12.4,169118,13.2,2024,CAH15,Business & management 
+17,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,181210,12.4,169118,13.2,2024,CAH16 ,Geography & area studies
+18,H,Transportation and storage,53117,3.6,42426,3.3,2024,CAH10-01-05,Naval architecture
+19,H,Transportation and storage,53117,3.6,42426,3.3,2024,CAH10-01-04,Aeronautical and aerospace engineering
+20,H,Transportation and storage,53117,3.6,42426,3.3,2024,CAH10-03-04,Maritime technology
+21,H,Transportation and storage,53117,3.6,42426,3.3,2024,CAH15,Business & management 
+22,I,Accommodation and food service activities,117239,8,103653,8.1,2024,CAH15,Business & management 
+23,I,Accommodation and food service activities,117239,8,103653,8.1,2024,CAH16 ,Geography & area studies
+24,J,Information and communication,32206,2.2,27550,2.1,2024,CAH04,Computing
+25,J,Information and communication,32206,2.2,27550,2.1,2024,CAH11,Mathematical sciences
+26,K,Financial and insurance activities,37283,2.6,33964,2.6,2024,CAH15 ,Business & management
+27,K,Financial and insurance activities,37283,2.6,33964,2.6,2024,CAH11 ,Mathematical sciences
+28,L,Real estate activities,25191,1.7,22407,1.7,2024,CAH16-01-02 ,Land and property management
+29,L,Real estate activities,25191,1.7,22407,1.7,2024,CAH15, Business & management 
+30,L,Real estate activities,25191,1.7,22407,1.7,2024,CAH17 ,Law
+31,M,"Professional, scientific and technical activities",82294,5.6,64955,5.1,2024,CAH15 ,Business & management
+32,M,"Professional, scientific and technical activities",82294,5.6,64955,5.1,2024,CAH17  ,Law
+33,M,"Professional, scientific and technical activities",82294,5.6,64955,5.1,2024,CAH02 ,Biological sciences
+34,N,Administrative and support service activities,85599,5.9,78907,6.1,2024,CAH15 ,Business & management
+35,N,Administrative and support service activities,85599,5.9,78907,6.1,2024,CAH17  ,Law
+36,N,Administrative and support service activities,85599,5.9,78907,6.1,2024,CAH03,Biological sciences
+37,O,Public administration and defence; compulsory social security,108359,7.4,100417,7.8,2024,CAH16-01,Politics
+38,O,Public administration and defence; compulsory social security,108359,7.4,100417,7.8,2024,CAH17 ,Law
+39,O,Public administration and defence; compulsory social security,108359,7.4,100417,7.8,2024,CAH15,Business & management 
+40,O,Public administration and defence; compulsory social security,108359,7.4,100417,7.8,2024,CAH24,Social studies
+41,P,Education,131645,9,123797,9.6,2024,CAH14 ,Education & teaching
+42,Q,Human health and social work activities,241828,16.6,225179,17.5,2024,CAH01 ,Medicine & dentistry
+43,Q,Human health and social work activities,241828,16.6,225179,17.5,2024,CAH02 ,Biological sciences
+44,Q,Human health and social work activities,241828,16.6,225179,17.5,2024,CAH13 ,Psychology & behavioural sciences
+45,R,"Arts, entertainment and recreation",41960,2.9,35444,2.8,2024,CAH20 ,"Creative arts & design, "
+46,R,"Arts, entertainment and recreation",41960,2.9,35444,2.8,2024,CAH22,"Media, journalism & communications"
+47,S,Other service activities,30982,2.1,24240,1.9,2024,NULL,NULL

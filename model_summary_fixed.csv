@@ -1,0 +1,2 @@
+Model,Accuracy,F1_Score,Best_K,Features_Used,Sample_Size,Employable_Count
+KNN-TOPSIS (Fixed),0.9333333333333333,0.9333333333333333,7,"['Employee_Ratio', 'Workforce_Density', 'Job_Concentration', 'Log_Workforce', 'Log_Employees', 'Industry_Code_Encoded', 'CAH_Code_Encoded']",47,21
